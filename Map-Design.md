@@ -38,7 +38,7 @@
 <img src="https://github.com/r09521516/icg2021_final/blob/5050a3653e4832c0a1721284c81d1be844c61acf/gif/player.gif" width="210" height="200"/>    
   
 > Player
-> * Player Control Script 
+> * [Player Control](https://github.com/r09521516/icg2021_final/wiki/Player-and-Camera-Control)
 > * Box Collider
 > * Rigidbody (use gravity)
 > * Mesh Renderer
