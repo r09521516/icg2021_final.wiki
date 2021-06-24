@@ -5,8 +5,8 @@
   
 <img src="https://github.com/r09521516/icg2021_final/blob/4eb2157f72c7256e5c78882b533f1c308cfe2808/gif/city.gif" width="600" height="280"/>     
  
-> 透過Mapbox下載地圖，選擇使用內建package的模擬真實城市景觀作為基本設定。  
-> * 設置經緯度呈現位置在舊金山(37.784179,-122.401583)
+> 透過Mapbox下載地圖，使用內建package的模擬真實城市景觀作為基本設定。  
+> * 設置經緯度呈現位置於舊金山(37.784179,-122.401583)
 > * 地表和建築物設置Mesh Collider以及NavMesh
 > * 增加邊界，防止出界墜落
   
