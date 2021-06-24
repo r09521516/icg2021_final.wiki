@@ -37,13 +37,13 @@
   
 ## 2) 駕駛鏡頭
   
-駕駛鏡頭固定於車體後方，不可移動不可旋轉  
+駕駛鏡頭固定於車體後上方，不可移動不可旋轉  
   
 <img src="https://github.com/r09521516/icg2021_final/blob/3ac8bb0c14bdeece97bfa147a33832c6cfe69c39/gif/cameraback.gif" width="400" height="238"/>     
 
 ## 3) 追蹤鏡頭
   
-Projection : Orthographic  
+Projection : Orthographic
   
 <img src="https://github.com/r09521516/icg2021_final/blob/3ac8bb0c14bdeece97bfa147a33832c6cfe69c39/gif/cameratop.gif" width="400" height="238"/>     
 
