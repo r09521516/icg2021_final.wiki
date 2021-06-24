@@ -1,5 +1,12 @@
 # 玩家控制
 
+### 基礎操作
+* ↑ (UpArrow)   ： 前進/加速
+* ↓ (DownArrow) ： 後退/減速
+* ← (LeftArrow) ： 向左轉
+* → (RightArrow)： 向右轉
+* R ： 返回初始位置
+
 
 # 鏡頭控制
 
@@ -27,6 +34,7 @@
 
 ## 駕駛鏡頭
 駕駛鏡頭不可移動不可旋轉
+https://github.com/r09521516/icg2021_final/blob/3ac8bb0c14bdeece97bfa147a33832c6cfe69c39/gif/cameraback.gif
 
 
 ## 追蹤鏡頭
