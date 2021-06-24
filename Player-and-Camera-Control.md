@@ -7,6 +7,7 @@
 * → (RightArrow)： 向右轉
 * R ： 返回初始位置
 
+<img src="https://github.com/r09521516/icg2021_final/blob/3a9110c96f1eebee4b7f6c4381fcce1aa80d2c30/gif/carcontrol.gif" width="400" height="238"/>
 
 # 鏡頭控制
 
@@ -17,7 +18,8 @@
 * 上方數字3： Tracing Camera 切換追蹤鏡頭
 
 
-## 自由鏡頭
+
+## 1) 自由鏡頭
 預設為初始鏡頭，可自由移動，且能自由旋轉視角。
 
 ### 移動
@@ -29,19 +31,19 @@
 * E　： 向下方移動
 
 ### 旋轉視角
-* 滑鼠左鍵　： 按下時拖曳旋轉  
+* 滑鼠左鍵 ： 按下時拖曳旋轉  
   
 <img src="https://github.com/r09521516/icg2021_final/blob/3ac8bb0c14bdeece97bfa147a33832c6cfe69c39/gif/camerafree.gif" width="400" height="238"/>     
   
-## 駕駛鏡頭
+## 2) 駕駛鏡頭
   
-駕駛鏡頭不可移動不可旋轉  
+駕駛鏡頭固定於車體後方，不可移動不可旋轉  
   
 <img src="https://github.com/r09521516/icg2021_final/blob/3ac8bb0c14bdeece97bfa147a33832c6cfe69c39/gif/cameraback.gif" width="400" height="238"/>     
 
 
 
-## 追蹤鏡頭
+## 3) 追蹤鏡頭
   
   
 <img src="https://github.com/r09521516/icg2021_final/blob/3ac8bb0c14bdeece97bfa147a33832c6cfe69c39/gif/cameratop.gif" width="400" height="238"/>     
