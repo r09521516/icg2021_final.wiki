@@ -16,9 +16,9 @@
 * 上方數字1： Free Camera 切換自由鏡頭
 * 上方數字2： Driving Camera 切換駕駛鏡頭
 * 上方數字3： Tracing Camera 切換追蹤鏡頭
-
-
-
+  
+<img src="https://github.com/r09521516/icg2021_final/blob/b694236fa4e134dd77cefe880013ee6b4a2acd7b/gif/cameracontrol.gif" width="400" height="238"/>  
+  
 ## 1) 自由鏡頭
 預設為初始鏡頭，可自由移動，且能自由旋轉視角。
 
@@ -41,10 +41,9 @@
   
 <img src="https://github.com/r09521516/icg2021_final/blob/3ac8bb0c14bdeece97bfa147a33832c6cfe69c39/gif/cameraback.gif" width="400" height="238"/>     
 
-
-
 ## 3) 追蹤鏡頭
   
+Projection : Orthographic  
   
 <img src="https://github.com/r09521516/icg2021_final/blob/3ac8bb0c14bdeece97bfa147a33832c6cfe69c39/gif/cameratop.gif" width="400" height="238"/>     
 
