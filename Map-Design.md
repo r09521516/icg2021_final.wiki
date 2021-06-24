@@ -2,28 +2,53 @@
 
 
 * 環境  
-> 經由Mapbox下載地圖，可以選擇自製地圖或是套用真實地景，由於我們的模型需要較為複雜的城市樣貌，因此選擇使用內建package的模擬真實城市景觀作為基本設定。  
-> 首先設置經緯度呈現範圍 (,)，將地表和建築物設置Collider以及NavMesh，增加邊界防止出界墜落。
   
+<img src="https://github.com/r09521516/icg2021_final/blob/4eb2157f72c7256e5c78882b533f1c308cfe2808/gif/city.gif" width="600" height="280"/>     
+ 
+> 透過Mapbox下載地圖，選擇使用內建package的模擬真實城市景觀作為基本設定。  
+> * 設置經緯度呈現位置在舊金山(37.784179,-122.401583)
+> * 地表和建築物設置Mesh Collider以及NavMesh
+> * 增加邊界，防止出界墜落
   
+<img src="https://github.com/r09521516/icg2021_final/blob/4eb2157f72c7256e5c78882b533f1c308cfe2808/gif/citytop.png" width="400" height="400"/>  
+<img src="https://github.com/r09521516/icg2021_final/blob/4eb2157f72c7256e5c78882b533f1c308cfe2808/gif/cityside.png" width="800" height="130"/>
+<img src="https://github.com/r09521516/icg2021_final/blob/4eb2157f72c7256e5c78882b533f1c308cfe2808/gif/citycorner.png" width="800" height="120"/>
+  
+   
+***
+
 * 人物  
-> NavMeshAgent
-> 避開建築物範圍隨機產生人物隨機遊走，形成路上障礙物。
-  
 
+<img src="https://github.com/r09521516/icg2021_final/blob/e47ae85287b1ee02b6071d5545cdabbe49c6b064/gif/man.png" width="150" height="200"/> 
   
-* 玩家模型  
+> Man
+> * Box Collider
+> * Rigidbody (use gravity)
+> * Mesh Renderer
+> * Nav Mesh Agent
+> * 避開建築物範圍隨機產生
+> * 隨機遊走，形成路上障礙物
 
+<img src="https://github.com/r09521516/icg2021_final/blob/e47ae85287b1ee02b6071d5545cdabbe49c6b064/gif/man.gif" width="600" height="440"/>  
+    
+***
+   
+* 玩家模型 
+ 
+<img src="https://github.com/r09521516/icg2021_final/blob/5050a3653e4832c0a1721284c81d1be844c61acf/gif/player.gif" width="210" height="200"/>    
+  
 > Player
 > * Player Control Script 
 > * Box Collider
 > * Rigidbody (use gravity)
 > * Mesh Renderer
   
-
-* 食物模型  
-<img src="https://github.com/assistantor/icg2020_mid_B/blob/master/picture/carrot.png" width="150" height="200"/>   
-
+***
+  
+* 食物模型 
+ 
+<img src="https://github.com/r09521516/icg2021_final/blob/5050a3653e4832c0a1721284c81d1be844c61acf/gif/carrot.gif" width="150" height="200"/>  
+  
 > Carrot
 > * Entity  
 > * Box Collider
