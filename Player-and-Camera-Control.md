@@ -30,16 +30,23 @@
 
 ### 旋轉視角
 * 滑鼠左鍵　： 按下時拖曳旋轉  
-
-
+  
+<img src="https://github.com/r09521516/icg2021_final/blob/3ac8bb0c14bdeece97bfa147a33832c6cfe69c39/gif/camerafree.gif" width="400" height="238"/>     
+  
 ## 駕駛鏡頭
-駕駛鏡頭不可移動不可旋轉
-https://github.com/r09521516/icg2021_final/blob/3ac8bb0c14bdeece97bfa147a33832c6cfe69c39/gif/cameraback.gif
+  
+駕駛鏡頭不可移動不可旋轉  
+  
+<img src="https://github.com/r09521516/icg2021_final/blob/3ac8bb0c14bdeece97bfa147a33832c6cfe69c39/gif/cameraback.gif" width="400" height="238"/>     
+
 
 
 ## 追蹤鏡頭
+  
+  
+<img src="https://github.com/r09521516/icg2021_final/blob/3ac8bb0c14bdeece97bfa147a33832c6cfe69c39/gif/cameratop.gif" width="400" height="238"/>     
 
-
+  
 ***
   
 >  [Back to Top](https://github.com/r09521516/icg2021_final/wiki/Player-and-Camera-Control#玩家控制)
