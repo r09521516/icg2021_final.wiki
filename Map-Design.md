@@ -1,7 +1,7 @@
 # 地圖設計
 
 
-* 環境  
+### 環境  
   
 <img src="https://github.com/r09521516/icg2021_final/blob/4eb2157f72c7256e5c78882b533f1c308cfe2808/gif/city.gif" width="600" height="280"/>     
  
@@ -17,7 +17,7 @@
    
 ***
 
-* 人物  
+### 人物  
 
 <img src="https://github.com/r09521516/icg2021_final/blob/e47ae85287b1ee02b6071d5545cdabbe49c6b064/gif/man.png" width="150" height="200"/> 
   
@@ -33,7 +33,7 @@
     
 ***
    
-* 玩家模型 
+### 玩家模型 
  
 <img src="https://github.com/r09521516/icg2021_final/blob/5050a3653e4832c0a1721284c81d1be844c61acf/gif/player.gif" width="210" height="200"/>    
   
@@ -45,7 +45,7 @@
   
 ***
   
-* 食物模型 
+### 食物模型 
  
 <img src="https://github.com/r09521516/icg2021_final/blob/5050a3653e4832c0a1721284c81d1be844c61acf/gif/carrot.gif" width="150" height="200"/>  
   
