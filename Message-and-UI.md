@@ -11,6 +11,7 @@
 
 ## 文字導覽
 
+https://github.com/r09521516/icg2021_final/blob/0fa35bcc98d544a45ff1014c03029ae266a5a7da/gif/uiinfo.png
 
 ## 訊息介面
 
